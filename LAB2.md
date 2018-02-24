@@ -13,6 +13,9 @@ Code
 ![](https://github.com/vanetoj/PythonDeepLearning/blob/master/lab_week2/Documentation/Screenshot%20(21).png)
 Output
 ![](https://github.com/vanetoj/PythonDeepLearning/blob/master/lab_week2/Documentation/Screenshot%20(20).png)
+![](https://github.com/vanetoj/PythonDeepLearning/blob/master/lab_week2/Documentation/Screenshot%20(19).png)
+Exercise 4
+
 
 
 this is the out put from un
