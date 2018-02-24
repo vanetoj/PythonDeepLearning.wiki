@@ -12,6 +12,7 @@ Exercise 3
 Code
 ![](https://github.com/vanetoj/PythonDeepLearning/blob/master/lab_week2/Documentation/Screenshot%20(21).png)
 Output
+![](https://github.com/vanetoj/PythonDeepLearning/blob/master/lab_week2/Documentation/Screenshot%20(20).png)
 
 
 this is the out put from un
