@@ -15,6 +15,7 @@ Output
 ![](https://github.com/vanetoj/PythonDeepLearning/blob/master/lab_week2/Documentation/Screenshot%20(20).png)
 ![](https://github.com/vanetoj/PythonDeepLearning/blob/master/lab_week2/Documentation/Screenshot%20(19).png)
 Exercise 4
+![](https://github.com/vanetoj/PythonDeepLearning/blob/master/lab_week2/Documentation/Screenshot%20(24).png)
 
 
 
