@@ -1,1 +1,1 @@
-Welcome to the PythonDeepLearning wiki!
+![](PythonDeepLearning/Lab3/Screen shots/EX1.png)
