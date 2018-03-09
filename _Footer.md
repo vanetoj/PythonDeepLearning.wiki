@@ -1,0 +1,1 @@
+![](PythonDeepLearning/Lab3/Screen shots/EX1.png)
